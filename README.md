@@ -1,11 +1,16 @@
 # 🛡️ OpenShred
 
+> [!IMPORTANT]
+> **Project cancelled — December 8, 2026.**
+>
+> Google did not approve OpenShred's authentication scheme without third-party validation. The maintainer has decided not to invest in that validation and has cancelled the project. Development and maintenance have ended, and the planned roadmap will not be pursued.
+>
+> The source code remains available under the MIT License for reference and independent forks. The documentation below describes the last development version; it does not indicate Google approval or ongoing support.
+
 **YOUR OPEN-SOURCE DIGITAL SHREDDER.**
 **Automate GDPR/CCPA requests, purge your data from broker databases, and permanently reclaim your inbox.**
 
 A comprehensive web application that scans your Gmail inbox for data broker communications, generates legally compliant deletion requests, and tracks broker responses—all with an intuitive dashboard and powerful analytics.
-
-[Live demo](https://app.dimitroff.work)
 
 ![OpenShred demo](https://raw.githubusercontent.com/kirilan/OpenShred/refs/heads/main/demo/anti-spam.gif)
 
@@ -17,24 +22,7 @@ A comprehensive web application that scans your Gmail inbox for data broker comm
 ---
 
 > [!WARNING]
-> **🚧 EARLY DEVELOPMENT VERSION 🚧**
->
-> This project is currently in **active development** and should be considered **alpha/beta quality**.
->
-> **Known Limitations:**
-> - ⚠️ Not production-ready - use at your own risk
-> - 🐛 May contain bugs and incomplete features
-> - 🔄 APIs and database schema may change without notice
-> - 📝 Documentation may be incomplete or outdated
-> - 🔒 Security features are still being hardened
->
-> **Recommended Usage:**
-> - ✅ Development and testing environments only
-> - ✅ Personal experimentation and learning
-> - ✅ Contributing to development
-> - ❌ Not recommended for production use with real personal data
->
-> **Contributions welcome!** Help us make this production-ready. See [Contributing](#-contributing) section below.
+> This discontinued project is an unfinished alpha/beta version and is not recommended for production use with real personal data. No further fixes or security updates are planned.
 
 ---
 
@@ -688,22 +676,7 @@ OpenShred/
 
 ## 🤝 Contributing
 
-Contributions are welcome! See **[CONTRIBUTING.md](CONTRIBUTING.md)** for detailed setup instructions for Windows, Linux, and macOS.
-
-### Quick Steps:
-1. **Fork the repository**
-2. **Set up your environment**: `./scripts/setup.sh` (Linux/macOS) or `.\scripts\setup.ps1` (Windows)
-3. **Create a feature branch**: `git checkout -b feature/amazing-feature`
-4. **Make your changes** (pre-commit hooks run automatically)
-5. **Push and open a Pull Request**
-
-### **Areas for Contribution**
-- Add more data brokers to `backend/data/data_brokers.json`
-- Improve response detection algorithms
-- Add internationalization (i18n)
-- Create mobile-responsive designs
-- Write comprehensive tests
-- Improve documentation
+Development has ended. The maintainer is no longer accepting contributions or pursuing the roadmap. You may fork the code under the MIT License. The historical [contributor guide](CONTRIBUTING.md) remains available for independent forks.
 
 ---
 
@@ -733,12 +706,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## 📞 Support
 
-If you encounter issues:
-
-- **Google OAuth Setup**: See [Google Cloud Documentation](https://cloud.google.com/docs/authentication)
-- **API Usage**: Check the interactive docs at http://localhost:8000/docs
-- **Bug Reports**: [Open an issue](https://github.com/kirilan/OpenShred/issues)
-- **Feature Requests**: [Start a discussion](https://github.com/kirilan/OpenShred/discussions)
+This project is no longer maintained. Support, bug fixes, and feature development have ended.
 
 ---
 
@@ -813,7 +781,9 @@ If you encounter issues:
 
 ## 🧞️ Roadmap
 
-### Near-term (next sprint)
+**Cancelled:** The items below are retained as a historical record. No further work is planned.
+
+### Former near-term plans
 - [x] ~~Democratize all features - remove admin requirements~~ ✅ Completed in v1.2.x
 - [x] ~~Per-user AI Assist with encrypted API keys~~ ✅ Completed in v1.2.x
 - [ ] Ship backend rate limiting & abuse controls on scan/task endpoints
@@ -821,14 +791,14 @@ If you encounter issues:
 - [ ] Better dashboard error surfaces for expired tokens / 401s
 - [ ] User profile page with API key management and usage stats
 
-### Mid-term (v1.5)
+### Former mid-term plans (v1.5)
 - [ ] Customizable email templates plus identity/attachment support
 - [ ] Manual response overrides and request notes
 - [ ] Dark mode plus advanced filtering/search across tables
 - [ ] Export deletion history & analytics (CSV/PDF)
 - [ ] Automated follow-up reminders with Slack/email notifications
 
-### Long-term (v2.0 vision)
+### Former long-term plans (v2.0 vision)
 - [ ] Additional email providers (Outlook, Proton, Yahoo)
 - [ ] Mobile/desktop companions & browser extension
 - [ ] Multi-user workspaces with role-based access control
